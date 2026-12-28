@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bio Link & ຮັບວຽກ</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: "Noto Sans Lao", "Phetsarath OT", sans-serif;
+    }
+
+    body {
+      min-height: 100vh;
+      background: linear-gradient(135deg, #090d16, #111d35);
+      color: #f8fafc;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 24px 16px;
+    }
+
+    .card {
+      width: 100%;
+      max-width: 380px;
+      background: rgba(30, 41, 59, 0.85);
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 22px;
+      padding: 28px 22px;
+      text-align: center;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    .avatar {
+      width: 78px;
+      height: 78px;
+      margin: 0 auto 14px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #38bdf8, #818cf8);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
+    }
+
+    h1 {
+      font-size: 22px;
+      margin-bottom: 6px;
+    }
+
+    .bio {
+      color: #cbd5e1;
+      font-size: 14px;
+      margin-bottom: 16px;
+    }
+
+    .services {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .services span {
+      font-size: 12px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: rgba(56, 189, 248, 0.15);
+      color: #7dd3fc;
+    }
+
+    .btn {
+      display: block;
+      margin: 10px 0;
+      padding: 13px;
+      border-radius: 12px;
+      background: #334155;
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      color: #f8fafc;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 15px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+      opacity: 0.9;
+    }
+
+    .btn.primary {
+      background: linear-gradient(90deg, #38bdf8, #6366f1);
+      border: none;
+      color: #ffffff;
+    }
+
+    footer {
+      margin-top: 18px;
+      font-size: 11px;
+      color: #64748b;
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="avatar">⚡</div>
+    <h1>ຊື່ຮ້ານ / ຊື່ເຈົ້າ</h1>
+    <p class="bio">ຮັບເຮັດປົກ • ຕັດຕໍ່ • ເວັບ Bio Link</p>
+
+    <div class="services">
+      <span>✔ ງານໄວ</span>
+      <span>✔ ລາຄານັກຮຽນ</span>
+      <span>✔ ແກ້ໄຂໄດ້</span>
+    </div>
+
+    <a href="#" class="btn primary">📩 ທັກສັ່ງງານ / ສອບຖາມ</a>
+    <a href="#" class="btn">Facebook</a>
+    <a href="#" class="btn">TikTok</a>
+    <a href="#" class="btn">Discord</a>
+
+    <footer>© 2026 ສ້າງດ້ວຍມືຖືໃນ TrebEdit</footer>
+  </div>
+</body>
+</html>
